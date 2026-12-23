@@ -23,7 +23,7 @@ Walkie is a speech-to-text app for **macOS, Windows, and Linux**:
 - **Read Aloud.** Have any text read back to you in a natural voice.
 - **Yours to control.** Custom dictionary, snippets, per-app text styles, and keyboard shortcuts. In Local mode, nothing leaves your machine.
 
-Dictation is free; meetings and this MCP connector are part of the Work plan.
+Dictation is free; meetings and this MCP connector come with every paid plan, from Pro up.
 
 <p align="center">
   <img src="assets/walkie-overlay-6.png" width="340" alt="Walkie's dictation overlay — the Walkie grille, a live audio visualizer, a timer, and a glowing orange recording dot" />
@@ -69,7 +69,7 @@ Connect over OAuth 2.0 to `https://mcp.trywalkie.com/mcp`.
 ## Requirements
 
 - The **Walkie desktop app** (macOS/Windows) — the local server reads Walkie's on-device meeting database.
-- A **Walkie Work plan** or higher.
+- A **Walkie Pro plan** or higher.
 
 ## Privacy
 
